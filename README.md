@@ -1,96 +1,72 @@
-# Documentation Specialist Portfolio | Enterprise Documentation Portal
+# Documentation Specialist Portfolio | MadCap Flare Documentation Portal
 
 ## Overview
 
-The Enterprise Documentation Portal is an independent portfolio project in the Enterprise Documentation category. I will use MadCap Flare to design, build, and maintain a central portal for documentation that teams manage across multiple projects.
-
-The case study will focus on the solution, from the business challenges that shape the design to the way authors will share content and readers will navigate it. I will use documentation from the CardFlow Credit Origination Platform (CCOP) as sample content.
+The MadCap Flare Documentation Portal is an independent **Structured Authoring & Publishing** case study. I will use MadCap Flare to transform selected CardFlow documents into searchable, reusable topics. The planned HTML5 website will be called the **CardFlow Documentation Portal**.
 
 ## Branch Purpose
 
-The `enterprise_doc_portal` branch isolates portal development from the main portfolio. I will use this branch to design and validate the solution before integration.
-
-- Design the portal architecture.
-- Define the content hierarchy and navigation model.
-- Configure MadCap Flare projects and shared resources.
-- Migrate existing CardFlow documentation into Flare.
-- Develop reusable components and standard templates.
-- Automate repetitive documentation tasks.
-- Establish content quality and governance practices.
-- Test the published output and validate it against the project objectives.
+The `structured_auth_and_pub` branch holds the case study while I plan the migration, test authoring decisions, and document the publishing process. I will review the work here before integrating it into the main portfolio.
 
 ## Business Context
 
-In this representative enterprise scenario, departments maintain documents in separate repositories, formats, and authoring environments. Readers need to know where to look before they can find the information they need. Even closely related documents follow different structures and use different styles.
+The SaaS Documentation project shows how I developed the original CardFlow documentation set. Complete documents support review and sign-off. A reader searching for one procedure needs enough context to start the task without reading the preceding chapter.
 
-Authors have few ways to reuse content across documentation sets. When a shared procedure changes, they must locate, update, and check each copy manually. As the collection grows, these repeated tasks increase maintenance effort and make inconsistencies harder to detect.
+This project will explore how to preserve the meaning and sequence of the source material while making individual topics useful on their own.
 
 ## Project Objectives
 
-- Give readers one place to access enterprise documentation.
-- Make relevant topics easier to find through structured navigation and search.
-- Establish an architecture that authors can maintain as the collection grows.
-- Let authors reuse content and resources across projects.
-- Standardize authoring practices and presentation.
-- Reduce repetitive preparation and validation work through automation.
-- Define governance practices that help keep content consistent over time.
+- Help readers find a procedure through navigation or search.
+- Keep prerequisites, steps, and expected results together during migration.
+- Reuse common instructions while preserving differences between roles.
+- Publish consistent, responsive product documentation and verify it after each change.
 
 ## Proposed Solution
 
-I will use MadCap Flare as the primary authoring and publishing platform. The proposed modular design will let authors maintain individual documentation projects independently while sharing content, branding, and publishing standards. Readers will access the projects through a single web portal.
+I will start by testing a single Flare project with selected CardFlow content and one web publishing target.
 
-| Capability | Description |
+| Capability | Proposed application |
 | --- | --- |
-| Multi-Project Architecture | Organize documentation into projects that authors can maintain independently. |
-| Global Project Linking (GPL) | Share selected content and resources across Flare projects. |
-| Information Architecture | Arrange categories, documents, and topics in a logical hierarchy. |
-| Contextual Navigation | Show navigation options relevant to the selected category or document. |
-| Content Reuse | Maintain common topics, stylesheets, templates, and other resources for reuse. |
-| Content Migration | Convert existing documents into structured topics. |
-| Workflow Automation | Automate repetitive steps in content preparation, migration, and validation. |
-| Content Quality | Define formatting and structural standards and check topics against them. |
-| Publishing | Combine the projects into a unified web portal. |
+| Project organization | Group topics by document and manage shared resources centrally. |
+| Topic-based authoring | Separate conceptual explanations, procedures, and reference information. |
+| Information architecture | Connect document-specific navigation with search and related topics. |
+| Content migration | Map Microsoft Word styles and headings to Flare topics. |
+| Single sourcing and content reuse | Evaluate variables, snippets, conditions, and shared topics. |
+| Styling and presentation | Apply consistent typography, templates, and responsive image styles. |
+| Workflow automation | Identify repeatable import checks and route exceptions for review. |
+| Content quality | Verify terminology, cross-references, resources, and task completeness. |
+| HTML5 publishing | Generate and test the CardFlow Documentation Portal separately from the portfolio. |
 
 ## Project Deliverables
 
-The case study will document the business rationale, architecture, and implementation of the proposed solution.
+The links open the planning sections of the case study. Each deliverable remains planned until its implementation is complete.
 
 | Deliverable | Description | Status |
 | --- | --- | --- |
-| Project Overview | Business challenges, objectives, and project scope. | Planned |
-| Solution Architecture | Flare project structure, Global Project Linking, shared resources, and publishing strategy. | Planned |
-| Information Architecture | Content hierarchy, contextual navigation, search, and discoverability. | Planned |
-| Content Migration | Migration strategy and method for converting Microsoft Word documents into Flare topics. | Planned |
-| Workflow Automation | Repetitive documentation tasks and the workflows that will automate them. | Planned |
-| Content Quality | Validation, consistency, maintainability, and governance practices. | Planned |
-| Solution Demonstration | Walkthrough of the working documentation portal. | Planned |
-| Results and Lessons Learned | Evaluation of operational efficiency, maintainability, scalability, and implementation challenges. | Planned |
+| [Project Overview](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#project-overview) | Source documents, users, scope, and success criteria. | Planned |
+| [Project Architecture](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#project-architecture) | Proposed Flare project organization and dependencies. | Planned |
+| [Information Architecture](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#information-architecture) | Document hierarchy, navigation, and search. | Planned |
+| [Content Migration](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#content-migration) | Word import preparation, review, and integration. | Planned |
+| [Topic-Based Authoring](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#topic-based-authoring) | Concept, task, and reference topic design. | Planned |
+| [Single Sourcing and Content Reuse](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#single-sourcing-and-content-reuse) | Variables, snippets, conditions, and shared topics. | Planned |
+| [Styling and Publishing](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#styling-and-publishing) | Templates, stylesheets, skin, and HTML5 target. | Planned |
+| [Content Quality and Validation](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#content-quality-and-validation) | Source checks and published output testing. | Planned |
+| [Solution Demonstration](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#solution-demonstration) | Planned walkthrough of the CardFlow Documentation Portal. | Planned |
+| [Results and Lessons Learned](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#results-and-lessons-learned) | Evaluation of migration, maintenance, and usability. | Planned |
 
 ## Technology Stack
 
-I will use Flare to build the portal. The existing portfolio uses Markdown and Material for MkDocs to present case studies.
-
-| Technology or Capability | Purpose |
+| Technology | Purpose |
 | --- | --- |
-| MadCap Flare | Author topics, manage projects, and publish the portal in HyperText Markup Language 5 (HTML5). |
-| Global Project Linking (GPL) | Share resources and reuse content across Flare projects. |
-| Extensible HyperText Markup Language (XHTML) | Structure the content of individual Flare topics. |
-| Cascading Style Sheets (CSS) | Define portal branding, layout, and presentation. |
-| JavaScript | Enhance navigation and add interactive features. |
-| Microsoft Word | Supply source documents for migration into Flare. |
-| Git and GitHub | Track changes and manage the repository. |
-| Markdown | Write the portfolio case study. |
-| Material for MkDocs | Integrate the case study into the published portfolio. |
+| MadCap Flare | Planned topic authoring, reuse, and HTML5 publishing. |
+| Cascading Style Sheets (CSS) | Planned styling of topics, images, and tables. |
+| Microsoft Word | Source material for the migration pilot. |
+| Markdown and Material for MkDocs | Present the case study in the existing portfolio. |
+| Git and GitHub | Track revisions and host the portfolio source. |
 
 ## Documentation Practices
 
-I will apply these practices throughout the documentation lifecycle.
-
-- **Authoring and reuse** ? Write task-focused topics and maintain shared content in a single source.
-- **Information architecture** ? Group related topics and define navigation paths between them.
-- **Migration and standardization** ? Map source documents to topics and apply consistent structures and templates.
-- **Workflow automation and quality assurance** ? Automate repeatable checks and review migrated content for accuracy.
-- **Governance and version control** ? Define how authors will review, track, publish, and maintain changes.
+I will compare imported topics with the source, apply consistent terminology and templates, and review shared content in every context where it appears. I will track revisions in version control and repeat navigation, search, and publishing checks after changes.
 
 ## Sample Content and Confidentiality
 
@@ -106,6 +82,8 @@ The project is currently in the planning and portfolio preparation stage. I will
 
 ## Related Resources
 
+- [Structured Authoring & Publishing](docs/projects/structured-authoring-publishing/README.md)
+- [MadCap Flare Documentation Portal](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md)
 - [Published Documentation Specialist Portfolio](https://sarmiento-jovi.github.io/github-doc-portfolio-mkdocs/)
 - [Main Repository](https://github.com/sarmiento-jovi/github-doc-portfolio-mkdocs/tree/main)
 - [CardFlow Credit Origination Platform](docs/projects/saas-documentation/cardflow-credit-origination-platform/)
