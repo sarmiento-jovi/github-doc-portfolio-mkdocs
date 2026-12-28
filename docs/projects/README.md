@@ -9,7 +9,7 @@ hide:
 
 Explore documentation projects and samples demonstrating how I analyze, structure, communicate, and manage technical information across different documentation contexts.
 
-The portfolio includes **Software as a Service (SaaS) documentation** and **technical visualization**. **Structured Authoring & Publishing** is in development, **API documentation** is an active learning project, and **AI-enabled documentation and automation** is planned. Across these areas, the portfolio reflects the broader practices required to keep documentation structured, maintainable, consistent, and useful throughout its lifecycle.
+The portfolio combines completed project work with areas of ongoing and planned development. Current work includes end-to-end Software as a **Service (SaaS) documentation and technical visualization**, while **API documentation** is an active learning project and **AI-enabled documentation and automation** represents a planned area for future development. Across these areas, the portfolio reflects the broader practices required to keep documentation structured, maintainable, consistent, and useful throughout its lifecycle.
 
 
 <!-- The project areas range from end-to-end **Software as a Service (SaaS) documentation** and **API documentation** to **technical visualization** and **AI-enabled documentation workflows**. Together, they demonstrate both the creation of individual documentation artifacts and the broader practices required to keep documentation structured, maintainable, consistent, and useful throughout its lifecycle. -->
@@ -21,14 +21,6 @@ The portfolio includes **Software as a Service (SaaS) documentation** and **tech
     End-to-end SaaS documentation covering business requirements, system design, user guidance, traceability, and other supporting documentation.
 
     [Explore SaaS Documentation →](saas-documentation/){ .card-link }
-
--   **Structured Authoring & Publishing**
-
-    Explore how topic-based authoring, content migration, and professional publishing tools help authors structure, manage, reuse, and publish technical documentation.
-
-    **In Development**
-
-    [Explore Structured Authoring & Publishing →](structured-authoring-publishing/README.md){ .card-link }
 
 -   **Visual Documentation**
 
