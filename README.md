@@ -1,126 +1,130 @@
-# Documentation Specialist Portfolio | Sandbox
+# Technical Writing Portfolio
 
-The `sandbox` branch is the central integration and testing environment for ongoing development of Jovi Sarmiento's Technical Writing Portfolio. It brings together changes to the Markdown documentation, MkDocs configuration, and site layout before release.
+I'm Jovi Sarmiento, a Documentation Specialist working with enterprise software and Software as a Service (SaaS) products. I write requirements, explain system behavior, and develop task-based guidance. This portfolio also shows how I use structured authoring, documentation engineering, and docs-as-code practices to maintain and publish that work.
 
-> [!IMPORTANT]
-> This branch may contain incomplete documentation, experimental features, and work in progress.
+**[Explore the published portfolio](https://sarmiento-jovi.github.io/github-doc-portfolio-mkdocs/)**
 
-[Published portfolio](https://sarmiento-jovi.github.io/github-doc-portfolio-mkdocs/) · [Main branch](https://github.com/sarmiento-jovi/github-doc-portfolio-mkdocs/tree/main)
+## Portfolio Overview
 
-## 1. Branch Purpose
+The [project collection](docs/projects/README.md) pairs writing samples with the decisions behind them. For example, you can follow a credit application from a business requirement to the steps a user takes, then see how I plan to adapt those steps for readers who arrive through search.
 
-Use `sandbox` to combine updates from dedicated feature branches and test how they work together. Review the integrated portfolio here before promoting changes to `main`, keeping unfinished work separate from the production source.
+The [downloads page](docs/downloadable-documentation/README.md) collects documents, diagrams, and a traceability workbook. The Markdown topics, navigation files, and site customizations in this repository show how I organize the web editions.
 
-This workflow also provides practical experience in Git repository management and documentation engineering through pull requests, build validation, and release reviews.
+## Featured Projects
 
-## 2. Branching Strategy
+### SaaS Documentation
 
-The repository uses a simplified Gitflow-inspired model. The table distinguishes existing branches from planned ones and describes their intended roles.
+[CardFlow Credit Origination Platform](docs/projects/saas-documentation/cardflow-credit-origination-platform/) is a fictional, multi-tenant SaaS case study. The available documentation covers business and system requirements, functional design, user stories and acceptance criteria, architecture, and user assistance.
 
-| Branch | Purpose | Lifecycle |
-| --- | --- | --- |
-| `main` | Maintain the stable source for production releases. | Existing, long-lived |
-| `sandbox` | Integrate and validate changes across projects. | Existing, long-lived |
-| `enterprise_doc_portal` | Develop the enterprise documentation portal. | Existing, feature branch |
-| `vale-github-action` | Integrate Vale prose linting with GitHub Actions. | Existing, feature branch |
-| `cicd_automation` | Develop automated build, validation, and release workflows. | Planned, feature branch |
-| `api_documentation` | Expand the API documentation samples. | Planned, feature branch |
-| `gh-pages` | Store the generated MkDocs site for publication. | Existing, refreshed on deployment |
+Three documents are also available as linked web topics. Explore the [Business Requirements Document][brd], [System Architecture Diagram][architecture], and [User Guide][guide]. The [Requirements Traceability Matrix][matrix] connects related deliverables.
 
-### Branching Architecture
+[brd]: docs/projects/saas-documentation/cardflow-credit-origination-platform/artifacts/business-requirement-documents/
+[architecture]: docs/projects/saas-documentation/cardflow-credit-origination-platform/artifacts/system-architecture-diagram/
+[guide]: docs/projects/saas-documentation/cardflow-credit-origination-platform/artifacts/user-guide/
+[matrix]: docs/assets/downloads/cardflow/05-ccop-requirements-traceability-matrix.xlsx
 
-The diagram shows the intended workflow for future changes. It does not record branch ancestry or imply that merging into `main` triggers deployment.
+### Structured Authoring & Publishing
 
-```mermaid
-flowchart TD
-    M[main] -->|Sync released changes| S[sandbox]
-    S -.->|Release PR| M
-    M -->|Publish approved build| P[gh-pages]
-    S --> E[enterprise_doc_portal]
-    S --> V[vale-github-action]
-    S --> C["cicd_automation (planned)"]
-    S --> A["api_documentation (planned)"]
-    E -.-> S
-    V -.-> S
-    C -.-> S
-    A -.-> S
+The [MadCap Flare Documentation Portal][flare] case study is **in development**. It uses the existing CardFlow documentation to show how I would turn a Word chapter into topics that readers can use independently. The case study includes a [three-stage migration plan][migration], [topic design examples][topics], a [content reuse plan][reuse], and [validation criteria][quality].
 
-    classDef production fill:#2563eb,color:#fff,stroke:#1e40af
-    classDef integration fill:#b45309,color:#fff,stroke:#92400e
-    classDef feature fill:#047857,color:#fff,stroke:#065f46
-    classDef published fill:#475569,color:#fff,stroke:#334155
-    class M production
-    class S integration
-    class E,V,C,A feature
-    class P published
+The proposed implementation uses one Flare project and a responsive HTML5 publishing target. The working CardFlow Documentation Portal is still planned.
+
+[flare]: docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md
+[migration]: docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#content-migration
+[topics]: docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#topic-based-authoring
+[reuse]: docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#single-sourcing-and-content-reuse
+[quality]: docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#content-quality-and-validation
+
+### Visual Documentation
+
+Four [visual case studies](docs/projects/visual-documentation/) explain how the audience and communication problem informed each diagram. They cover GitHub's pull request workflow, the OpenTelemetry demonstration architecture, the Northwind order data model, and a GitHub Actions and GitHub Pages publishing workflow.
+
+### API Documentation
+
+My [application programming interface (API) documentation project](docs/projects/api-documentation/) is an ongoing learning initiative. I am studying endpoint descriptions, authentication, request and response examples, error handling, and OpenAPI. Reference samples are pending.
+
+### AI Documentation & Automation
+
+This [planned project area](docs/projects/ai-documentation-automation/) outlines potential uses of artificial intelligence (AI) in change detection, consistency checks, and release note drafting, with human review of source accuracy.
+
+## Documentation Approaches
+
+- **Document-based writing** — Complete PDF deliverables support review of a specification or guide as a whole. The Excel workbook supports requirements tracing.
+- **Topic-based authoring** — A task such as [Uploading Supporting Documents][upload] gives readers the starting point, numbered steps, and expected result on one page.
+- **Information architecture** — Nested navigation files organize topics by document. Custom footer logic keeps sequential reading within each CardFlow artifact.
+- **Content reuse** — The Flare design identifies where shared login instructions, product variables, or snippets could replace duplicate text and where role-specific instructions should stay separate.
+- **Docs-as-code and automation** — Git tracks content and configuration together. MkDocs generates pages, navigation, and the search index from source files. A strict build turns warnings into build failures.
+
+[upload]: docs/projects/saas-documentation/cardflow-credit-origination-platform/artifacts/user-guide/credit-applications/uploading-supporting-documents.md
+
+## Technology Stack
+
+| Technology | Purpose |
+| --- | --- |
+| Markdown and HTML | Author topics and structure custom page elements. |
+| Git and GitHub | Maintain source history and review changes. |
+| Python and MkDocs | Run the local preview, build the static site, and validate it in strict mode. |
+| Material for MkDocs | Provide the theme, breadcrumbs, and navigation components. |
+| MkDocs search and awesome-nav plugins | Generate the search index and assemble navigation from nested `.nav.yml` files. |
+| CSS and JavaScript | Style pages and control image previews, tables of contents, and navigation boundaries. |
+| GitHub Pages | Host the published portfolio. |
+
+## Repository Structure
+
+```text
+.
+├── docs/
+│   ├── index.md                     Portfolio home page
+│   ├── .nav.yml                     Top-level navigation
+│   ├── projects/                    Case studies, topics, and project navigation
+│   ├── downloadable-documentation/  Download catalog
+│   ├── assets/                      Documents, images, and branding
+│   ├── more-about-me/               Professional background and skills
+│   ├── stylesheets/                 Site styles
+│   └── javascripts/                 Navigation and interaction logic
+├── overrides/                       Material theme customizations
+├── mkdocs.yml                       Site configuration
+├── requirements.txt                 Python dependencies
+└── README.md                        Repository guide
 ```
 
-**Legend** — Blue marks production source, amber marks integration, green marks feature work, and gray marks generated output. Solid arrows point from source to destination for synchronization, feature creation, or publication. Dashed arrows point to the target of a pull request (PR).
+## Documentation Workflow
 
-## 3. Development Workflow
+1. Edit the Markdown source and associated assets. Update the relevant navigation file when adding or moving a topic.
+2. Preview the affected pages. Check headings, links, downloads, and document boundaries on desktop and narrow screens.
+3. Review the Git diff, check for whitespace errors, and run a strict build. Check external destinations separately.
+4. Commit reviewed source changes. For publication, generate the static site with MkDocs and publish the output through GitHub Pages.
 
-| Step | Activity | Source Branch | Target Branch |
-| --- | --- | --- | --- |
-| 1 | Create a branch for a focused change. | `sandbox` | Feature branch |
-| 2 | Develop and commit the changes. | Feature branch | Feature branch |
-| 3 | Preview and test locally. | Feature branch | Local preview |
-| 4 | Open a pull request describing the changes and test results. | Feature branch | `sandbox` |
-| 5 | Review the diff, resolve conflicts, and merge approved changes. | Feature branch | `sandbox` |
-| 6 | Validate the integrated portfolio against the release criteria. | `sandbox` | Local preview |
-| 7 | Open a release pull request and merge after approval. | `sandbox` | `main` |
-| 8 | Build and publish the approved revision. | `main` | `gh-pages` |
-| 9 | Delete the merged feature branch if no further work depends on it. | Feature branch | N/A |
+The GitHub Actions diagram is a documentation sample. This repository contains no GitHub Actions workflow that automatically builds or deploys the portfolio.
 
-## 4. Testing and Validation
+## Local Development
 
-### Local checks
+Use Python 3 with pip and Git. From the repository root, create a virtual environment outside the working tree and activate it. The following commands use PowerShell.
 
-With the [project dependencies](requirements.txt) installed, run these commands from the repository root. Repeat the checks on `sandbox` after integration.
+```powershell
+python -m venv "$HOME\.venvs\writing-portfolio"
+& "$HOME\.venvs\writing-portfolio\Scripts\Activate.ps1"
+python -m pip install -r requirements.txt
+```
 
-1. Review the Markdown diff for accuracy, consistent terminology, formatting, and unintended drafts.
-2. Start the local preview and open the address printed by MkDocs.
+Start the local preview and open the address printed by MkDocs.
 
-   ```sh
-   mkdocs serve
-   ```
+```powershell
+python -m mkdocs serve
+```
 
-3. Check the navigation order, page headings, and section anchors. Follow internal links, open external references, and test downloads. Inspect tables, diagrams, and menus at desktop and mobile widths.
-4. Stop the preview with Ctrl+C and run a strict build. Resolve warnings and errors before release.
+Stop the server with Ctrl+C. Review pending changes and build the site in strict mode.
 
-   ```sh
-   mkdocs build --strict
-   ```
+```powershell
+git status --short
+git diff --check
+python -m mkdocs build --strict
+```
 
-### Planned automation
+The build writes to the ignored `site/` directory by default. Edit files under `docs/` to change the published content.
 
-The current `sandbox` source contains no GitHub Actions workflows or Vale configuration. Planned checks include Vale prose linting and automated strict builds. When workflows are added, review their syntax, triggers, and permissions, then verify the results on a test pull request. Keep publication separate from development checks.
+## Author
 
-## 5. Release Criteria
+**Jovi Sarmiento** · Documentation Specialist
 
-Before merging a release pull request into `main`, confirm each item.
-
-- [ ] Documentation is complete and reviewed.
-- [ ] All changes intended for this release are integrated.
-- [ ] The release contains no unintended drafts or experimental changes.
-- [ ] The strict MkDocs build succeeds.
-- [ ] Navigation, internal links, external links, and downloads have been verified.
-- [ ] All applicable quality checks have passed.
-- [ ] Existing published URLs are preserved where required.
-- [ ] The destination branch's README has been reviewed and preserved.
-- [ ] The portfolio is ready for production publication.
-
-## 6. Branch Management Guidelines
-
-- Keep `main` release-ready. Use `sandbox` for integration and validation.
-- Isolate unfinished work on dedicated feature branches until it is ready for review.
-- Review changes through pull requests and resolve merge conflicts before promotion.
-- Preserve the destination branch's root README during merges. In particular, check the release diff to ensure this sandbox guide will not replace the portfolio overview on `main`.
-- Publish only from approved revisions of `main`. Avoid deploying from development branches.
-- Fix publication issues in the source and rebuild. Leave generated files on `gh-pages` untouched by hand.
-
-## 7. Related Resources
-
-- [Published Technical Writing Portfolio](https://sarmiento-jovi.github.io/github-doc-portfolio-mkdocs/)
-- [Repository](https://github.com/sarmiento-jovi/github-doc-portfolio-mkdocs) · [Main branch](https://github.com/sarmiento-jovi/github-doc-portfolio-mkdocs/tree/main) · [GitHub Actions](https://github.com/sarmiento-jovi/github-doc-portfolio-mkdocs/actions)
-- [MkDocs configuration](mkdocs.yml) · [Portfolio home page](docs/index.md)
-- [CardFlow Credit Origination Platform](docs/projects/saas-documentation/cardflow-credit-origination-platform/) · [API documentation](docs/projects/api-documentation/) · [Visual documentation](docs/projects/visual-documentation/)
+[Professional experience](docs/more-about-me/professional-experience/) · [Skills & Tools](docs/more-about-me/skills-tools/) · [About My Work](docs/more-about-me/about-my-work/)

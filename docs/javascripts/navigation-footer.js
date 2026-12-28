@@ -1,19 +1,8 @@
-/*This function implmements no Previous/Next link should cross from one project into another. 
-
-Last CardFlow page
-Next → API Documentation
-different project
-→ hide Next
-
-Last API page
-Next → Visual Documentation
-different project
-→ hide Next
-
-AI Documentation Automation
-Next → Skills & Tools
-outside Projects entirely
-→ hide Next */
+// Each case study in these categories has its own footer navigation.
+const CASE_STUDY_CATEGORIES = new Set([
+    "saas-documentation",
+    "structured-authoring-publishing"
+]);
 
 function updateProjectFooter() {
     const path = normalizePath(window.location.pathname);
@@ -143,8 +132,7 @@ function getProjectSegments(path) {
 /*
  * Identify the navigation scope for a page.
  *
- * Each project is its own scope. SaaS Documentation and its CardFlow
- * case study have separate scopes.
+ * Projects and their independent case studies have separate scopes.
  *
  * If the project contains document artifacts under
  * /artifacts/<artifact-name>/, each artifact becomes
@@ -161,7 +149,7 @@ function getNavigationScope(segments) {
 
     const project = segments[0];
 
-    if (project === "saas-documentation" && segments[1]) {
+    if (CASE_STUDY_CATEGORIES.has(project) && segments[1]) {
         const caseStudy = segments[1];
 
         if (segments[2] === "artifacts" && segments[3]) {
@@ -218,22 +206,12 @@ function isNavigationScopeStart(segments) {
         return true;
     }
 
-    /*
-     * Document artifact landing page
-     *
-     * Example:
-     * /projects/saas-documentation/cardflow-credit-origination-platform/
-     * artifacts/system-architecture-diagram/
-     */
-    if (
-        (segments.length === 3 && segments[1] === "artifacts") ||
-        (segments.length === 4 && segments[0] === "saas-documentation" && segments[2] === "artifacts") ||
-        (segments.length === 2 && segments[0] === "saas-documentation")
-    ) {
-        return true;
+    if (CASE_STUDY_CATEGORIES.has(segments[0])) {
+        return segments.length === 2 ||
+            (segments.length === 4 && segments[2] === "artifacts");
     }
 
-    return false;
+    return segments.length === 3 && segments[1] === "artifacts";
 }
 
 

@@ -1,6 +1,7 @@
 nav:
   - Projects Overview: README.md
   - SaaS Documentation: saas-documentation
+  - Structured Authoring & Publishing: structured-authoring-publishing
   - Visual Documentation: visual-documentation/README.md
   - API Documentation: api-documentation/README.md  
   - AI Documentation & Automation: ai-documentation-automation/README.md
