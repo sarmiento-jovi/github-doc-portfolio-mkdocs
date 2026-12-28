@@ -1,4 +1,4 @@
-# AI Documentation Automation
+# AI Documentation & Automation
 
 <aside class="project-status" aria-label="Project status">
   <p class="project-status__heading">PLANNED PROJECT AREA</p>
