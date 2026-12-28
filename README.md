@@ -1,90 +1,130 @@
-# Documentation Specialist Portfolio | MadCap Flare Documentation Portal
+# Technical Writing Portfolio
 
-## Overview
+I'm Jovi Sarmiento, a Documentation Specialist working with enterprise software and Software as a Service (SaaS) products. I write requirements, explain system behavior, and develop task-based guidance. This portfolio also shows how I use structured authoring, documentation engineering, and docs-as-code practices to maintain and publish that work.
 
-The MadCap Flare Documentation Portal is an independent **Structured Authoring & Publishing** case study. I will use MadCap Flare to transform selected CardFlow documents into searchable, reusable topics. The planned HTML5 website will be called the **CardFlow Documentation Portal**.
+**[Explore the published portfolio](https://sarmiento-jovi.github.io/github-doc-portfolio-mkdocs/)**
 
-## Branch Purpose
+## Portfolio Overview
 
-The `structured_auth_and_pub` branch holds the case study while I plan the migration, test authoring decisions, and document the publishing process. I will review the work here before integrating it into the main portfolio.
+The [project collection](docs/projects/README.md) pairs writing samples with the decisions behind them. For example, you can follow a credit application from a business requirement to the steps a user takes, then see how I plan to adapt those steps for readers who arrive through search.
 
-## Business Context
+The [downloads page](docs/downloadable-documentation/README.md) collects documents, diagrams, and a traceability workbook. The Markdown topics, navigation files, and site customizations in this repository show how I organize the web editions.
 
-The SaaS Documentation project shows how I developed the original CardFlow documentation set. Complete documents support review and sign-off. A reader searching for one procedure needs enough context to start the task without reading the preceding chapter.
+## Featured Projects
 
-This project will explore how to preserve the meaning and sequence of the source material while making individual topics useful on their own.
+### SaaS Documentation
 
-## Project Objectives
+[CardFlow Credit Origination Platform](docs/projects/saas-documentation/cardflow-credit-origination-platform/) is a fictional, multi-tenant SaaS case study. The available documentation covers business and system requirements, functional design, user stories and acceptance criteria, architecture, and user assistance.
 
-- Help readers find a procedure through navigation or search.
-- Keep prerequisites, steps, and expected results together during migration.
-- Reuse common instructions while preserving differences between roles.
-- Publish consistent, responsive product documentation and verify it after each change.
+Three documents are also available as linked web topics. Explore the [Business Requirements Document][brd], [System Architecture Diagram][architecture], and [User Guide][guide]. The [Requirements Traceability Matrix][matrix] connects related deliverables.
 
-## Proposed Solution
+[brd]: docs/projects/saas-documentation/cardflow-credit-origination-platform/artifacts/business-requirement-documents/
+[architecture]: docs/projects/saas-documentation/cardflow-credit-origination-platform/artifacts/system-architecture-diagram/
+[guide]: docs/projects/saas-documentation/cardflow-credit-origination-platform/artifacts/user-guide/
+[matrix]: docs/assets/downloads/cardflow/05-ccop-requirements-traceability-matrix.xlsx
 
-I will start by testing a single Flare project with selected CardFlow content and one web publishing target.
+### Structured Authoring & Publishing
 
-| Capability | Proposed application |
-| --- | --- |
-| Project organization | Group topics by document and manage shared resources centrally. |
-| Topic-based authoring | Separate conceptual explanations, procedures, and reference information. |
-| Information architecture | Connect document-specific navigation with search and related topics. |
-| Content migration | Map Microsoft Word styles and headings to Flare topics. |
-| Single sourcing and content reuse | Evaluate variables, snippets, conditions, and shared topics. |
-| Styling and presentation | Apply consistent typography, templates, and responsive image styles. |
-| Workflow automation | Identify repeatable import checks and route exceptions for review. |
-| Content quality | Verify terminology, cross-references, resources, and task completeness. |
-| HTML5 publishing | Generate and test the CardFlow Documentation Portal separately from the portfolio. |
+The [MadCap Flare Documentation Portal][flare] case study is **in development**. It uses the existing CardFlow documentation to show how I would turn a Word chapter into topics that readers can use independently. The case study includes a [three-stage migration plan][migration], [topic design examples][topics], a [content reuse plan][reuse], and [validation criteria][quality].
 
-## Project Deliverables
+The proposed implementation uses one Flare project and a responsive HTML5 publishing target. The working CardFlow Documentation Portal is still planned.
 
-The links open the planning sections of the case study. Each deliverable remains planned until its implementation is complete.
+[flare]: docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md
+[migration]: docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#content-migration
+[topics]: docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#topic-based-authoring
+[reuse]: docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#single-sourcing-and-content-reuse
+[quality]: docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#content-quality-and-validation
 
-| Deliverable | Description | Status |
-| --- | --- | --- |
-| [Project Overview](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#project-overview) | Source documents, users, scope, and success criteria. | Planned |
-| [Project Architecture](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#project-architecture) | Proposed Flare project organization and dependencies. | Planned |
-| [Information Architecture](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#information-architecture) | Document hierarchy, navigation, and search. | Planned |
-| [Content Migration](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#content-migration) | Word import preparation, review, and integration. | Planned |
-| [Topic-Based Authoring](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#topic-based-authoring) | Concept, task, and reference topic design. | Planned |
-| [Single Sourcing and Content Reuse](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#single-sourcing-and-content-reuse) | Variables, snippets, conditions, and shared topics. | Planned |
-| [Styling and Publishing](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#styling-and-publishing) | Templates, stylesheets, skin, and HTML5 target. | Planned |
-| [Content Quality and Validation](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#content-quality-and-validation) | Source checks and published output testing. | Planned |
-| [Solution Demonstration](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#solution-demonstration) | Planned walkthrough of the CardFlow Documentation Portal. | Planned |
-| [Results and Lessons Learned](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md#results-and-lessons-learned) | Evaluation of migration, maintenance, and usability. | Planned |
+### Visual Documentation
+
+Four [visual case studies](docs/projects/visual-documentation/) explain how the audience and communication problem informed each diagram. They cover GitHub's pull request workflow, the OpenTelemetry demonstration architecture, the Northwind order data model, and a GitHub Actions and GitHub Pages publishing workflow.
+
+### API Documentation
+
+My [application programming interface (API) documentation project](docs/projects/api-documentation/) is an ongoing learning initiative. I am studying endpoint descriptions, authentication, request and response examples, error handling, and OpenAPI. Reference samples are pending.
+
+### AI Documentation & Automation
+
+This [planned project area](docs/projects/ai-documentation-automation/) outlines potential uses of artificial intelligence (AI) in change detection, consistency checks, and release note drafting, with human review of source accuracy.
+
+## Documentation Approaches
+
+- **Document-based writing** — Complete PDF deliverables support review of a specification or guide as a whole. The Excel workbook supports requirements tracing.
+- **Topic-based authoring** — A task such as [Uploading Supporting Documents][upload] gives readers the starting point, numbered steps, and expected result on one page.
+- **Information architecture** — Nested navigation files organize topics by document. Custom footer logic keeps sequential reading within each CardFlow artifact.
+- **Content reuse** — The Flare design identifies where shared login instructions, product variables, or snippets could replace duplicate text and where role-specific instructions should stay separate.
+- **Docs-as-code and automation** — Git tracks content and configuration together. MkDocs generates pages, navigation, and the search index from source files. A strict build turns warnings into build failures.
+
+[upload]: docs/projects/saas-documentation/cardflow-credit-origination-platform/artifacts/user-guide/credit-applications/uploading-supporting-documents.md
 
 ## Technology Stack
 
 | Technology | Purpose |
 | --- | --- |
-| MadCap Flare | Planned topic authoring, reuse, and HTML5 publishing. |
-| Cascading Style Sheets (CSS) | Planned styling of topics, images, and tables. |
-| Microsoft Word | Source material for the migration pilot. |
-| Markdown and Material for MkDocs | Present the case study in the existing portfolio. |
-| Git and GitHub | Track revisions and host the portfolio source. |
+| Markdown and HTML | Author topics and structure custom page elements. |
+| Git and GitHub | Maintain source history and review changes. |
+| Python and MkDocs | Run the local preview, build the static site, and validate it in strict mode. |
+| Material for MkDocs | Provide the theme, breadcrumbs, and navigation components. |
+| MkDocs search and awesome-nav plugins | Generate the search index and assemble navigation from nested `.nav.yml` files. |
+| CSS and JavaScript | Style pages and control image previews, tables of contents, and navigation boundaries. |
+| GitHub Pages | Host the published portfolio. |
 
-## Documentation Practices
+## Repository Structure
 
-I will compare imported topics with the source, apply consistent terminology and templates, and review shared content in every context where it appears. I will track revisions in version control and repeat navigation, search, and publishing checks after changes.
+```text
+.
+├── docs/
+│   ├── index.md                     Portfolio home page
+│   ├── .nav.yml                     Top-level navigation
+│   ├── projects/                    Case studies, topics, and project navigation
+│   ├── downloadable-documentation/  Download catalog
+│   ├── assets/                      Documents, images, and branding
+│   ├── more-about-me/               Professional background and skills
+│   ├── stylesheets/                 Site styles
+│   └── javascripts/                 Navigation and interaction logic
+├── overrides/                       Material theme customizations
+├── mkdocs.yml                       Site configuration
+├── requirements.txt                 Python dependencies
+└── README.md                        Repository guide
+```
 
-## Sample Content and Confidentiality
+## Documentation Workflow
 
-CardFlow is a fictional enterprise software as a service (SaaS) platform created for portfolio demonstrations. I will use independently developed CardFlow documentation, original branding, fictional sample data, and project resources I create for the portal.
+1. Edit the Markdown source and associated assets. Update the relevant navigation file when adding or moving a topic.
+2. Preview the affected pages. Check headings, links, downloads, and document boundaries on desktop and narrow screens.
+3. Review the Git diff, check for whitespace errors, and run a strict build. Check external destinations separately.
+4. Commit reviewed source changes. For publication, generate the static site with MkDocs and publish the output through GitHub Pages.
 
-I will exclude proprietary documentation, confidential business information, internal infrastructure details, and employer-owned assets.
+The GitHub Actions diagram is a documentation sample. This repository contains no GitHub Actions workflow that automatically builds or deploys the portfolio.
 
-## Development Status
+## Local Development
 
-**Status: In Development**
+Use Python 3 with pip and Git. From the repository root, create a virtual environment outside the working tree and activate it. The following commands use PowerShell.
 
-The project is currently in the planning and portfolio preparation stage. I will add implementation details, technical decisions, and supporting documentation as development progresses. I will integrate completed work into the main portfolio after review and validation.
+```powershell
+python -m venv "$HOME\.venvs\writing-portfolio"
+& "$HOME\.venvs\writing-portfolio\Scripts\Activate.ps1"
+python -m pip install -r requirements.txt
+```
 
-## Related Resources
+Start the local preview and open the address printed by MkDocs.
 
-- [Structured Authoring & Publishing](docs/projects/structured-authoring-publishing/README.md)
-- [MadCap Flare Documentation Portal](docs/projects/structured-authoring-publishing/madcap-flare-documentation-portal/README.md)
-- [Published Documentation Specialist Portfolio](https://sarmiento-jovi.github.io/github-doc-portfolio-mkdocs/)
-- [Main Repository](https://github.com/sarmiento-jovi/github-doc-portfolio-mkdocs/tree/main)
-- [CardFlow Credit Origination Platform](docs/projects/saas-documentation/cardflow-credit-origination-platform/)
-- [SaaS Documentation](docs/projects/saas-documentation/)
+```powershell
+python -m mkdocs serve
+```
+
+Stop the server with Ctrl+C. Review pending changes and build the site in strict mode.
+
+```powershell
+git status --short
+git diff --check
+python -m mkdocs build --strict
+```
+
+The build writes to the ignored `site/` directory by default. Edit files under `docs/` to change the published content.
+
+## Author
+
+**Jovi Sarmiento** · Documentation Specialist
+
+[Professional experience](docs/more-about-me/professional-experience/) · [Skills & Tools](docs/more-about-me/skills-tools/) · [About My Work](docs/more-about-me/about-my-work/)
