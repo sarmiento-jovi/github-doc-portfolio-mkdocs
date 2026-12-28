@@ -1,4 +1,4 @@
-# Technical Writing Portfolio | Sandbox
+# Documentation Specialist Portfolio | Sandbox
 
 The `sandbox` branch is the central integration and testing environment for ongoing development of Jovi Sarmiento's Technical Writing Portfolio. It brings together changes to the Markdown documentation, MkDocs configuration, and site layout before release.
 
