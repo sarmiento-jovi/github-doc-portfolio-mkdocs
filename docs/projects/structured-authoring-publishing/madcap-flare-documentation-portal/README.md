@@ -1,118 +1,114 @@
+<!-- PRE-PUBLICATION REVIEW:
+Verify all implementation claims against the completed MadCap Flare project.
+Confirm all three artifact URLs before merging into main.
+-->
+
+<style>
+@media (max-width: 600px) {
+  .md-typeset:has(#madcap-flare-documentation-portal) .md-typeset__table table {
+    table-layout: auto !important;
+  }
+
+  .md-typeset:has(#madcap-flare-documentation-portal) table:not([class]) :is(th, td) {
+    padding-inline: .4rem;
+    overflow-wrap: normal;
+  }
+}
+</style>
+
 # MadCap Flare Documentation Portal
 
-<aside class="project-status" aria-label="Project status">
-  <p class="project-status__heading">IN DEVELOPMENT</p>
-  <p class="project-status__text">The project is in the planning and portfolio preparation stage. I will expand this case study as I build and validate the portal.</p>
-</aside>
+This case study presents the development of a responsive HTML5 documentation portal using MadCap Flare, based on my independently developed documentation for the fictional **[CardFlow Credit Origination Platform (CCOP)](../../saas-documentation/cardflow-credit-origination-platform/README.md)**.
 
-How can a reader who lands on a single procedure through search tell where to start and what happens next? I will use MadCap Flare to turn selected Microsoft Word content into self-contained topics that also work together as a guide.
-
-The source is my independently developed documentation for the fictional [CardFlow Credit Origination Platform (CCOP)](../../saas-documentation/cardflow-credit-origination-platform/README.md). Material for MkDocs presents this case study. I will publish the **CardFlow Documentation Portal** separately as responsive HTML5 output from Flare.
-
-**Live portal availability:** I will add the portal link here after implementation and validation.
+The case study is published using Material for MkDocs, while the **CardFlow Documentation Portal** is published separately using MadCap Flare.
 
 ## What This Project Demonstrates
 
-The planned portal will show how I approach three authoring tasks.
+- Migrate Microsoft Word documentation into structured, topic-based content.
+- Design information architecture and navigation around reader needs.
+- Apply single sourcing and content reuse across multiple documents.
+- Manage centralized templates, stylesheets, and shared resources.
+- Configure, publish, and validate responsive HTML5 documentation.
 
-- Migrate Word content into structured topics and organize navigation around reader goals.
-- Maintain shared instructions in one place while preserving role-specific steps.
-- Manage templates and stylesheets, evaluate automated quality checks, and validate responsive HTML5 output.
+## Project Artifacts
 
-## Structured Authoring & Publishing
+The following resources provide access to the published documentation, source files, and generated output.
 
-I will use the same upload procedure to test how a topic works on its own and within a guide. The first release will focus on web publishing. For future multi-channel publishing, I will assess which content can be shared across formats and which presentation rules need to change.
+<!-- TODO: Add published CardFlow Documentation Portal URL. -->
+<!-- TODO: Add GitHub URL for MadCap Flare source project. -->
+<!-- TODO: Add GitHub URL for published HTML5 output. -->
+
+| Artifact | Description |
+|---|---|
+| **CardFlow Documentation Portal ↗** | Published HTML5 documentation portal. |
+| **MadCap Flare Project Files ↗** | Source topics, shared resources, and project configurations on GitHub. |
+| **Published HTML5 Files ↗** | Generated HTML5 documentation output on GitHub. |
 
 ## Project Overview
 
-The CardFlow case study covers requirements, architecture, and user assistance. Word and PDF editions give reviewers a complete document to read and annotate. Online readers may need just one task, such as attaching a supporting document to a credit application.
+The CardFlow Documentation Portal provides centralized access to business requirements, system architecture, and user guidance through a unified web-based documentation environment.
 
-I will start with selected User Guide procedures and link them to relevant business requirements and architecture topics. Applicants will need clear instructions, reviewers will need to understand what happens to an uploaded file, and authors will need to keep related guidance consistent.
+Selected CardFlow documentation was imported from Microsoft Word into MadCap Flare and restructured into individual topics while preserving technical accuracy, document relationships, and procedural context.
 
-I will test whether readers can find the upload procedure without knowing its chapter, identify the required starting point, and verify the outcome. I will also check whether an author can update shared guidance once without changing instructions that differ by role.
+### Project Architecture
 
-## Project Architecture
+A single MadCap Flare project manages the documentation set, enabling centralized maintenance of content, presentation, navigation, and publishing configurations.
 
-I propose **one Flare project** for the initial release. The selected documents describe one product, share terminology and branding, and will use one web publishing target. Separate projects would add synchronization and build dependencies before there is a need for independent releases.
+| Component | Purpose |
+|---|---|
+| Content topics | Store individual concepts, tasks, and reference information. |
+| Shared resources | Maintain reusable content, variables, templates, and stylesheets. |
+| Table of contents (TOC) | Define document hierarchy and reading sequence. |
+| HTML5 skin | Control the portal interface, navigation, and visual presentation. |
+| Publishing target | Configure and generate the responsive HTML5 output. |
 
-I will group topics by document and task, using stable, descriptive filenames such as `uploading-supporting-documents.htm`. I will keep images near the topics that use them and group shared stylesheets, templates, and snippets by resource type. Variables will hold recurring values. Condition tags will identify content that may vary by audience.
+### Information Architecture
 
-I will keep the tables of contents and HTML5 target settings separate from the topic text. As the collection grows, I will check dependencies before moving or retiring topics. If documents later require independent release schedules, I will evaluate separate projects and Global Project Linking (GPL) for sharing selected resources across them.
+The portal organizes documentation into three hierarchical levels.
 
-## Information Architecture
+| Level | Purpose | Example |
+|---|---|---|
+| Product | Provides centralized access to the documentation set. | CardFlow |
+| Document | Groups information according to its purpose and intended audience. | User Guide |
+| Topic | Addresses a specific information need. | Uploading Supporting Documents |
 
-The portal will organize content by product, document, and topic. In the User Guide, **Credit Application Processing** will introduce the task sequence. A reader who opens **Uploading Supporting Documents** directly will still need a way to return to that parent topic.
+The navigation structure supports sequential reading and direct topic access through search. Breadcrumbs, contextual cross-references, and document-specific navigation help readers understand where information belongs within the documentation set.
 
-| Navigation element | Intended behavior |
-| --- | --- |
-| Product home | Explain when to use the requirements, architecture documentation, or user guide. |
-| Table of contents (TOC) | Show the current document's hierarchy and highlight the active child topic. |
-| Breadcrumbs | Show the path back to the parent topic and document, including after a search. |
-| Previous and Next | Follow the document's reading order and stop at its boundaries. |
-| Cross-references and related topics | Link to a prerequisite within a procedure or offer a related task at the end. Label links that lead to another document. |
-| Search | Return results across documents and distinguish a requirement from a procedure with a similar title. |
+## Documentation Practices
 
-## Content Migration
+The CardFlow Documentation Portal applies three core documentation practices:
 
-I will pilot the Word import with a section containing numbered steps, screenshots, and links. The pilot will show which formatting decisions can be applied consistently across the remaining content.
+- **Topic-Based Authoring** — How information is divided into individual topics.
+- **Structured Authoring & Publishing** — How information is standardized and delivered.
+- **Single Sourcing and Content Reuse** — How information is maintained efficiently.
 
-| Stage | Work and review checkpoint |
-| --- | --- |
-| 1. Content Preparation and Cleanup | Assess Word styles, normalize heading levels, check table headers and list numbering, and inventory images and captions. Flag missing resources for review. |
-| 2. Pre-Import Review | Map Word styles to the Flare stylesheet, configure topic generation, and inspect a sample import. Confirm that heading-based splits keep prerequisites, steps, and results together. |
-| 3. Post-Import Integration | Compare topics with the source, reconnect images, resolve cross-references, and add topics to the TOC. Validate the sequence and formatting in a test build. |
+### Topic-Based Authoring
 
-I will evaluate automated checks for skipped headings, missing images, and topics absent from the TOC. I will review exceptions manually before accepting a split or changing the meaning of a procedure.
+Content is organized into self-contained topics that address specific reader needs. Each topic provides sufficient context for independent use while maintaining its relationship with the broader documentation set.
 
-## Topic-Based Authoring
+| Topic type | CardFlow example | Purpose |
+|---|---|---|
+| Concept | Credit Application Workflow | Explains the relationship between application submission, review, and approval. |
+| Task | Uploading Supporting Documents | Provides instructions for attaching supporting documents to a credit application. |
+| Reference | Application Status | Provides descriptions of application statuses and their corresponding meanings. |
 
-I will use the reader's goal to decide where a topic begins and ends. For example, the credit application chapter could support three different ways of finding information.
+### Structured Authoring & Publishing
 
-| Topic type | Proposed CardFlow example | Authoring decision |
-| --- | --- | --- |
-| Concept | Credit Application Workflow | Explain how submission, review, and approval relate before introducing individual tasks. |
-| Task | Uploading Supporting Documents | Start with the application record, give numbered steps, and state how to confirm the upload. |
-| Reference | Application Status | Organize status information from Tracking Application Status for quick lookup. |
+Standardized topic structures, templates, and stylesheets establish consistency across the documentation set.
 
-I will use a descriptive title, a matching filename, and a consistent heading hierarchy. Each task will identify its context even when opened from search. For the upload task, I will retain the **Documents** section and **Upload Document** control names from the guide. A related link to **Submitting an Application** will let readers continue without duplicating the submission steps.
+Procedural topics follow a common structure for prerequisites, instructions, step results, and expected outcomes. Presentation and publishing configurations are managed separately from the source content, allowing changes to be applied consistently across the portal.
 
-## Single Sourcing and Content Reuse
+The published output is validated for content consistency, navigation, cross-references, resource availability, and responsive behavior.
 
-Before reusing content, I will compare the source passages for differences in permissions, prerequisites, and outcomes. Similar wording alone will not justify sharing a procedure.
+### Single Sourcing and Content Reuse
 
-| Flare feature | Proposed use in CardFlow |
-| --- | --- |
-| Variables | Maintain the product name in one place and check its use in headings and body text. |
-| Snippets | Share an identical prerequisite, note, or warning only where the same instruction applies. |
-| Reusable topics and cross-references | Link to Logging In from tasks that require access. Compare application and amendment uploads before deciding whether their steps can share a topic. |
-| Conditions | Test condition tags on role-specific text only if an audience-specific output needs it. Check that conditional text leaves complete instructions in each variant. |
-| Shared resources | Apply common styles and templates while using the guide's role names consistently across related topics. |
+Shared information is maintained centrally to reduce duplication and simplify maintenance.
 
-## Styling and Publishing
+| Mechanism | Application |
+|---|---|
+| Variables | Product names and recurring terminology. |
+| Snippets | Shared instructions, prerequisites, notes, and warnings. |
+| Cross-references | Related procedures, concepts, and supporting information. |
+| Shared resources | Common templates, stylesheets, and visual elements. |
 
-I will use topic templates to keep prerequisites, steps, and results in a predictable order. Cascading Style Sheets (CSS) will control typography, spacing, table headers, and responsive images. I will check that screenshots remain legible and captions stay with the correct image.
-
-I will configure the HTML5 skin for CardFlow branding, navigation, and search. The publishing target will bring together the TOC, skin, and applicable conditions. I will generate a test build and review the home page, search results, and direct topic links at several screen widths. Print page layouts are outside the initial web release.
-
-## Content Quality and Validation
-
-I will review both the authoring source and the output that readers receive.
-
-| Quality dimension | Validation criteria |
-| --- | --- |
-| Structure and accuracy | Before publishing, check titles, heading order, terminology, and complete procedures against the source and authoring standards. |
-| Reuse and maintenance | Review snippet dependencies, variable values, and conditional text. Rebuild affected topics after a shared change and check for missing context. |
-| Links and resources | Resolve broken links, cross-references, and missing files. Confirm that published images, captions, and alternative text match the task. |
-| Navigation and search | Check TOC order and document boundaries. Search for “upload” and verify that the procedure is distinguishable from related requirements. |
-| Presentation | Check consistent formatting, readable tables, and responsive navigation on desktop and mobile. |
-| Published output | After publication, open direct links in a fresh browser session and repeat the upload walkthrough from the portal home page. |
-
-## Solution Demonstration
-
-The planned walkthrough will start on the CardFlow product home page. Readers will open the User Guide, follow its TOC to the upload task, and compare that route with a search. They will follow cross-references to related topics and see how shared content appears in context on desktop and mobile. I will use those examples to explain the authoring choices behind the published pages.
-
-## Results and Lessons Learned
-
-I will record the cleanup and review effort for the pilot import, then trace a shared content change through editing, rebuilding, and verification. This will help assess authoring effort, maintainability, and when reuse introduces extra review work.
-
-I will compare browsing and search by observing wrong turns, unsuccessful queries, and whether readers reach the intended task. I will also compare styling across topics and check whether repeated builds produce consistent output. I will document technical limitations, implementation challenges, and proposed improvements alongside the evidence for each lesson.
+Content reuse is applied where information remains accurate across different roles, workflows, and contexts.
