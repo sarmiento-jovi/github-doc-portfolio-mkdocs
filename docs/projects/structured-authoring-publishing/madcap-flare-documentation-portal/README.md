@@ -11,9 +11,21 @@ The source is my independently developed documentation for the fictional [CardFl
 
 **Live portal availability:** I will add the portal link here after implementation and validation.
 
+## What This Project Demonstrates
+
+The planned portal will show how I approach three authoring tasks.
+
+- Migrate Word content into structured topics and organize navigation around reader goals.
+- Maintain shared instructions in one place while preserving role-specific steps.
+- Manage templates and stylesheets, evaluate automated quality checks, and validate responsive HTML5 output.
+
+## Structured Authoring & Publishing
+
+I will use the same upload procedure to test how a topic works on its own and within a guide. The first release will focus on web publishing. For future multi-channel publishing, I will assess which content can be shared across formats and which presentation rules need to change.
+
 ## Project Overview
 
-The SaaS Documentation project shows how I developed CardFlow's requirements, architecture documentation, and user assistance. Word and PDF editions give reviewers a complete document to read and annotate. Online readers may need just one task, such as attaching a supporting document to a credit application.
+The CardFlow case study covers requirements, architecture, and user assistance. Word and PDF editions give reviewers a complete document to read and annotate. Online readers may need just one task, such as attaching a supporting document to a credit application.
 
 I will start with selected User Guide procedures and link them to relevant business requirements and architecture topics. Applicants will need clear instructions, reviewers will need to understand what happens to an uploaded file, and authors will need to keep related guidance consistent.
 

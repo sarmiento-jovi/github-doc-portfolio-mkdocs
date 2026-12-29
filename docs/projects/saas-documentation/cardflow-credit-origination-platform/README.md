@@ -2,6 +2,13 @@
 
 This case study presents documentation for CardFlow, a fictional multi-tenant SaaS platform designed to automate credit card application and approval processes, across business, functional, technical, and user perspectives.
 
+## What This Project Demonstrates
+
+- Document business and system requirements, then trace them to functional design, user stories, and acceptance criteria.
+- Explain the technical architecture to engineers and translate application workflows into task-based guidance for users.
+- Organize related web topics and downloadable documents so readers can follow a requirement across the documentation set.
+- Keep terminology and cross-references consistent as requirements, design, and user guidance evolve throughout the software lifecycle.
+
 ## SaaS Documentation Ecosystem
 
 The CardFlow documentation set represents a connected SaaS documentation ecosystem. Each artifact serves a distinct purpose and audience while contributing to a shared understanding of the product—from business requirements and system behavior to technical architecture and user guidance.
@@ -132,7 +139,7 @@ Explore selected CardFlow documentation published as web-based topics, covering 
 ## Downloadable Documentation
 Access selected CardFlow documentation as complete, traditionally authored deliverables available for download.
 
-- [System  Requirements Specification](../../../assets/downloads/cardflow/02-ccop-system-requirements-specification-document.pdf){ target="_blank" rel="noopener noreferrer" }
+- [System Requirements Specification](../../../assets/downloads/cardflow/02-ccop-system-requirements-specification-document.pdf){ target="_blank" rel="noopener noreferrer" }
 - [Functional Design Document](../../../assets/downloads/cardflow/03-ccop-functional-design-document.pdf){ target="_blank" rel="noopener noreferrer" }
 - [Requirements Traceability Matrix](../../../assets/downloads/cardflow/05-ccop-requirements-traceability-matrix.xlsx){ target="_blank" rel="noopener noreferrer" }
 - [User Stories & Acceptance Criteria](../../../assets/downloads/cardflow/04-ccop-user-stories-and-acceptance-criteria.pdf){ target="_blank" rel="noopener noreferrer" }

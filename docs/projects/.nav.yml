@@ -1,7 +1,7 @@
 nav:
   - Projects Overview: README.md
-  - SaaS Documentation: saas-documentation
-  - Structured Authoring & Publishing: structured-authoring-publishing
+  - CardFlow Credit Origination Platform: saas-documentation/cardflow-credit-origination-platform
+  - MadCap Flare Documentation Portal: structured-authoring-publishing/madcap-flare-documentation-portal/README.md
   - Visual Documentation: visual-documentation/README.md
   - API Documentation: api-documentation/README.md  
   - AI Documentation & Automation: ai-documentation-automation/README.md
