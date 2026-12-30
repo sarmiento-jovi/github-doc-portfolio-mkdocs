@@ -6,57 +6,67 @@ hide:
 
 # Case Study: MadCap Flare Documentation Portal
 
-*Designing a centralized documentation environment for multiple teams while maintaining independent content ownership.*
-
-**Role:** Documentation Specialist<br>
-**Tools:** MadCap Flare, XHTML, CSS, JavaScript, PowerShell<br>
-**Core competencies:** Information Architecture, Structured Authoring, Single Sourcing, Documentation Publishing
+This case study examines the organization, management, and publication of technical documentation across multiple teams and software projects using MadCap Flare.
 
 ## The Challenge
 
-Technical documentation was maintained primarily as individual Microsoft Word documents across multiple teams. As the documentation set expanded, maintaining consistent formatting, organizing related information, and providing centralized access became increasingly challenging.
+Maintaining technical documentation as individual Microsoft Word documents across multiple teams made it difficult to standardize presentation, organize related information, and provide centralized access.
 
-Readers needed a way to locate specific information without navigating entire documents, while authors needed to maintain their respective documentation independently.
+Without version control, changes to shared Word documents were difficult to track and attribute to individual contributors.
 
-The challenge was to establish a centralized documentation environment that could accommodate multiple teams, preserve existing document structures, and support future expansion.
+## Requirements
+
+The documentation portal must:
+
+- Provide centralized access to documentation across multiple teams and software projects.
+- Support independent maintenance of team-specific and application-specific documentation.
+- Preserve existing document structures and content accuracy.
+- Apply consistent branding and formatting.
+- Support document-specific navigation and cross-collection search.
+- Separate published documentation from editable source files.
+- Accommodate additional collections and documents.
 
 ## The Solution
 
-I designed a responsive HTML5 documentation portal using MadCap Flare, bringing independently maintained documentation together through a common publishing environment.
+I designed a responsive HTML5 documentation portal using MadCap Flare.
 
-The portal follows a multi-project architecture consisting of a master project and individual documentation Collections. Each Collection represents a team's documentation environment and is integrated into the master project through Global Project Linking (GPL).
+The portal consists of a master Flare project and individual collection projects. Each collection contains documentation for a specific team or software project and is integrated into the master project through Global Project Linking (GPL).
 
-This architecture allows teams to maintain their own content while sharing common presentation standards and providing readers with a unified entry point.
+This architecture supports independent content maintenance and centralized publishing.
 
 ## Key Design Decisions
 
+The following design decisions guided the development of the documentation portal.
+
 | Design decision | Rationale |
 |---|---|
-| Multi-project architecture | Maintain independent content ownership while supporting centralized publishing. |
-| Topic-based authoring | Allow readers to access specific concepts, procedures, and reference information directly. |
-| Hierarchical information architecture | Organize content according to Collection, category, document, and topic. |
-| Document-specific navigation | Preserve the reading sequence and prevent readers from unintentionally navigating into another document. |
-| Centralized shared resources | Maintain consistent branding, layouts, stylesheets, and reusable components. |
-| Cross-Collection search | Enable readers to locate information across the documentation portal. |
+| Created separate Flare projects for individual collections and linked them to a master project. | Maintain independent content ownership while supporting centralized publishing. |
+| Divided documents into individual topics. | Allow readers to access specific information directly. |
+| Organized content by collection, category, document, and topic. | Establish a consistent navigation hierarchy across collections. |
+| Restricted Previous and Next navigation to the current document. | Preserve the reading sequence and prevent unintended navigation between documents. |
+| Centralized branding, templates, and stylesheets. | Maintain consistent presentation across collections. |
+| Enabled search across collections. | Allow readers to locate information across teams and software projects without navigating individual collections. |
+| Separated published HTML5 output from editable source files. | Allow readers to access documentation without requiring access to the authoring environment. |
 
 ## Implementation
 
-Existing Microsoft Word documentation was imported into MadCap Flare and restructured into individual topics while preserving technical content, document hierarchy, and procedural context.
+I implemented the documentation portal through the following activities:
 
-Reusable project templates and shared resources established a consistent foundation for onboarding additional documentation Collections.
-
-Custom navigation components supplemented MadCap Flare's native functionality to support document-specific navigation, contextual breadcrumbs, and dynamically generated topic listings.
-
-Validation mechanisms were incorporated to check navigation behavior, document relationships, resource availability, and integration across the portal.
+- Imported Microsoft Word documents into MadCap Flare and restructured their content into individual topics while preserving document hierarchy and procedural context.
+- Developed reusable collection templates and shared resources.
+- Configured Global Project Linking to integrate collections into the master project.
+- Customized document navigation, breadcrumbs, and dynamically generated topic listings using XHTML, CSS, and JavaScript.
+- Implemented PowerShell scripts to validate navigation, document relationships, resource availability, and collection integration.
 
 ## Outcome
 
 The resulting documentation architecture supports:
 
 - Centralized access to independently maintained documentation.
-- Consistent presentation across multiple documentation Collections.
+- Consistent presentation across multiple documentation collections.
 - Direct access to individual topics through navigation and search.
-- Reusable configurations for onboarding additional teams and documents.
+- Reusable configurations for onboarding additional teams and software projects.
 - Preservation of document boundaries within a unified publishing environment.
+- Reduced exposure of editable source files through separate HTML5 publishing.
 
-The project established a repeatable approach to organizing, maintaining, and publishing technical documentation across multiple teams.
+The project established a repeatable approach to organizing, maintaining, and publishing technical documentation across multiple teams and software projects.
