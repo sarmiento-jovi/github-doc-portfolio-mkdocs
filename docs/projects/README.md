@@ -40,6 +40,12 @@ The portfolio combines completed project work with areas of ongoing and planned 
 
     [Coming Soon](ai-documentation-automation/){ .card-link }
 
+-   **Case Studies**
+
+    Explore real-world documentation challenges, the decisions behind the solutions, and the practices that guided their implementation.
+
+    [Explore Case Studies →](case-studies/README.md){ .card-link .case-studies-link }
+
 </div>
 
 ## Documentation Practices Demonstrated

@@ -34,9 +34,15 @@ function updateProjectFooter() {
         return;
     }
 
-    document.body.classList.add("project-footer-enabled");
-
     const segments = getProjectSegments(path);
+
+    // Skip the fixed bar and its reserved space on opted-out case studies.
+    if (segments[0] === "case-studies" && segments.length === 2 &&
+        document.querySelector(".md-footer__inner[hidden]")) {
+        return;
+    }
+
+    document.body.classList.add("project-footer-enabled");
 
     /*
      * Determine the current navigation scope.

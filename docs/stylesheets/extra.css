@@ -791,6 +791,25 @@ body:has(.homepage-hero) .md-content__inner::before {
 }
 
 
+/* Keep long words intact in the two-column case study tables. */
+@media screen and (max-width: 374px) {
+    .md-typeset:has(h1[id^="case-study-"]) table:not([class]) :is(th, td) {
+        padding-inline: .35rem;
+    }
+}
+
+/* Case Studies uses the Projects grid with at most two columns. */
+@media screen and (min-width: 1025px) {
+    .md-typeset .grid.cards.project-cards.case-study-cards > ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+.md-typeset .grid.cards.project-cards > ul > li:has(.case-studies-link),
+.md-typeset .grid.cards.case-study-cards > ul > li {
+    border-radius: 0;
+}
+
 /**************************** DESKTOP HEADER NAV ****************************/
 
 .portfolio-header-nav {
